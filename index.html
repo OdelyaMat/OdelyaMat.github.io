@@ -56,14 +56,14 @@ a { color: inherit; }
 .sky {
   position: fixed; inset: 0; z-index: 0; pointer-events: none;
   background: url("txt/bg.jpg") center 30% / cover no-repeat;
-  filter: brightness(0.55) saturate(1.1);
+  filter: brightness(0.46) saturate(1.1);
   transform: scale(1.12);
 }
 .sky-veil {
   position: fixed; inset: 0; z-index: 0; pointer-events: none;
   background:
     radial-gradient(ellipse at 70% 20%, transparent 0%, rgba(7,8,26,0.18) 60%),
-    linear-gradient(180deg, rgba(7,8,26,0.12) 0%, rgba(7,8,26,0.42) 55%, rgba(7,8,26,0.8) 100%);
+    linear-gradient(180deg, rgba(7,8,26,0.18) 0%, rgba(7,8,26,0.48) 55%, rgba(7,8,26,0.8) 100%);
 }
 
 /* Nav */
@@ -103,7 +103,7 @@ main { max-width: 1120px; margin: 0 auto; padding-inline: 20px; }
 /* Hero */
 .hero { padding-block: clamp(72px, 14vh, 150px) 72px; }
 .eyebrow {
-  font-family: var(--f-mono); font-size: clamp(15px, 1.9vw, 22px); color: var(--violet);
+  font-family: var(--f-mono); font-size: clamp(14px, 1.25vw, 18px); color: var(--violet);
   letter-spacing: 0.04em; margin: 0 0 24px;
 }
 .eyebrow .sep { color: var(--text-muted); padding-inline: 8px; }
